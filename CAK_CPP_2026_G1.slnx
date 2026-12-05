@@ -25,6 +25,7 @@
   <Folder Name="/Solutions/Masyvai/">
     <Project Path="SortInfo/SortInfo.vcxproj" Id="a5af74d5-e39e-459a-a50c-5dc0da00c0f0" />
     <Project Path="Užduotis 1. Pirmas elementas/Užduotis 1. Pirmas elementas.vcxproj" Id="3962bbe5-badf-4540-9d7e-cdc24af7cbd2" />
+    <Project Path="Užduotis 10. Ar skirtingi/Užduotis 10. Ar skirtingi.vcxproj" Id="b5d9ecfc-8953-41cc-82cb-73fa325ffdee" />
     <Project Path="Užduotis 3. Elementų suma/Užduotis 3. Elementų suma.vcxproj" Id="36b13826-a6af-478c-bad9-869d9c56dec1" />
     <Project Path="Užduotis 5. Teigiamų vidurkis/Užduotis 5. Teigiamų vidurkis.vcxproj" Id="0c14b5be-8270-4180-b03d-3a6b8522b05e" />
     <Project Path="Užduotis 7. Didžiausias lyginis v2/Užduotis 7. Didžiausias lyginis v2.vcxproj" Id="038ca631-7465-469d-ba34-e56b61a33fc1" />
