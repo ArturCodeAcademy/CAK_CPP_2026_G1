@@ -3,6 +3,9 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
+  <Folder Name="/Games/">
+    <Project Path="TikTakToe/TikTakToe.vcxproj" Id="75a7e5e2-3bef-48dc-b0b6-4619a0219c90" />
+  </Folder>
   <Folder Name="/Solutions/" />
   <Folder Name="/Solutions/For/">
     <Project Path="Užduotis 0. Snaigės/Užduotis 0. Snaigės.vcxproj" Id="13c72a24-46d4-4fa2-afdd-b46e1c42fe2f" />
